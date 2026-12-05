@@ -1,0 +1,12 @@
+C:\Users\morel\OneDrive\Pulpit\studia\repo\pprg-lab09\src\DungeonMap\FirstDungeonMap.Core\bin\Debug\net10.0\FirstDungeonMap.Core.deps.json
+C:\Users\morel\OneDrive\Pulpit\studia\repo\pprg-lab09\src\DungeonMap\FirstDungeonMap.Core\bin\Debug\net10.0\FirstDungeonMap.Core.dll
+C:\Users\morel\OneDrive\Pulpit\studia\repo\pprg-lab09\src\DungeonMap\FirstDungeonMap.Core\bin\Debug\net10.0\FirstDungeonMap.Core.pdb
+C:\Users\morel\OneDrive\Pulpit\studia\repo\pprg-lab09\src\DungeonMap\FirstDungeonMap.Core\obj\Debug\net10.0\FirstDungeonMap.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\morel\OneDrive\Pulpit\studia\repo\pprg-lab09\src\DungeonMap\FirstDungeonMap.Core\obj\Debug\net10.0\FirstDungeonMap.Core.AssemblyInfoInputs.cache
+C:\Users\morel\OneDrive\Pulpit\studia\repo\pprg-lab09\src\DungeonMap\FirstDungeonMap.Core\obj\Debug\net10.0\FirstDungeonMap.Core.AssemblyInfo.cs
+C:\Users\morel\OneDrive\Pulpit\studia\repo\pprg-lab09\src\DungeonMap\FirstDungeonMap.Core\obj\Debug\net10.0\FirstDungeonMap.Core.csproj.CoreCompileInputs.cache
+C:\Users\morel\OneDrive\Pulpit\studia\repo\pprg-lab09\src\DungeonMap\FirstDungeonMap.Core\obj\Debug\net10.0\FirstDungeonMap.Core.sourcelink.json
+C:\Users\morel\OneDrive\Pulpit\studia\repo\pprg-lab09\src\DungeonMap\FirstDungeonMap.Core\obj\Debug\net10.0\FirstDungeonMap.Core.dll
+C:\Users\morel\OneDrive\Pulpit\studia\repo\pprg-lab09\src\DungeonMap\FirstDungeonMap.Core\obj\Debug\net10.0\refint\FirstDungeonMap.Core.dll
+C:\Users\morel\OneDrive\Pulpit\studia\repo\pprg-lab09\src\DungeonMap\FirstDungeonMap.Core\obj\Debug\net10.0\FirstDungeonMap.Core.pdb
+C:\Users\morel\OneDrive\Pulpit\studia\repo\pprg-lab09\src\DungeonMap\FirstDungeonMap.Core\obj\Debug\net10.0\ref\FirstDungeonMap.Core.dll
